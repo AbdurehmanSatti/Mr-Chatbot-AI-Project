@@ -1,0 +1,17 @@
+# Local database: holds registered users and chat logs.
+# It is created automatically on first run, see README.md
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
